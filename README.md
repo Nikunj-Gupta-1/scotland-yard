@@ -7,6 +7,8 @@ A tactical, high-fidelity, multi-device web adaptation of the classic Ravensburg
 
 Built as a modern TypeScript monorepo featuring 60 FPS HTML5 Canvas cartography with organic curved routes, vector waterways and parks, real-time zero-cheat networked multiplayer, a mathematical "Suspect Possibility Cloud" deduction engine, 3D tabletop operative tokens, autonomous evasive AI, procedural Web Audio soundscapes, post-game replay analysis, and interactive collaborative whiteboards.
 
+![Digital Scotland Yard — 60 FPS London Transit Map & HUD](assets/gameplay_london.png)
+
 ---
 
 ## 🌟 Highlights & Features
