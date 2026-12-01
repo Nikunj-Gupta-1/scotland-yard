@@ -1,5 +1,7 @@
 # Digital Scotland Yard 🕵️‍♂️🔍
 
+[![CI](https://github.com/Nikunj-Gupta-1/scotland-yard/actions/workflows/ci.yml/badge.svg)](https://github.com/Nikunj-Gupta-1/scotland-yard/actions/workflows/ci.yml)
+
 > 🎮 **Project Type**: **Hobby Project**  
 > *Built purely for fun, exploration, and recreation (my AI credits were sitting unused and I'm paying for them, so I figured I might as well put them to good use!). This is not an academic research paper, commercial product, or professional enterprise project.*
 
